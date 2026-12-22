@@ -1,66 +1,64 @@
 # RU-26-00319_1C_Sonal-Yadav
-# TechFest 2027: College Event Website
+Web Development Laboratory: Set B
 
-A small static website for a college technical festival, built with HTML and CSS and published with GitHub Pages.
+University: Rungta International Skills University, Bhilai
+School: School of Computer Science and Engineering
+Course: Web Development: HTML, CSS, and JavaScript
+Course Code: RU-100-01-00002-V2
 
-**Live site:** https://YOUR-USERNAME.github.io/techfest/
+Name: YOUR NAME
+Roll Number: YOUR ROLL NUMBER
 
-## About
+This repository contains five practicals, one from each unit of the course.
 
-This project is Practical 5 (Unit 5: Web Hosting and Deployment) of the course *Web Development: HTML, CSS, and JavaScript* (RU-100-01-00002-V2) at Rungta International Skills University, Bhilai.
+Repository structure
 
-The website shows:
-
-- Event name, date and venue
-- Day schedule in a table
-- Contact details of the organisers
-
-## Folder structure
-
-```
-techfest/
-├── index.html
+web-lab/
 ├── README.md
-├── css/
+├── practical1/
+│   └── index.html
+├── practical2/
+│   └── index.html
+├── practical3/
+│   ├── index.html
 │   └── style.css
-└── images/
-    └── banner.svg
-```
+├── practical4/
+│   ├── index.html
+│   └── script.js
+└── practical5/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    └── images/
+        └── banner.svg
 
-## Technologies used
+Practicals
 
-- HTML5
-- CSS3 (Flexbox, Grid, media query for mobile)
-- Git and GitHub
-- GitHub Pages
+No.	Unit	Title	Topics used
+1	HTML Fundamentals	Travel Information Webpage	HTML5 structure, headings, paragraphs, <br>, <hr>, text formatting, unordered list, comment
+2	HTML5 Web Page Development	Online Event Registration Page	Form, input types, labels, dropdown, checkbox, required validation, Submit and Reset
+3	CSS	Responsive College Course Page	External CSS, Grid, box model, :hover, media query
+4	JavaScript Fundamentals	Interactive Simple Calculator	Functions, conditionals, addEventListener(), DOM methods
+5	Web Hosting and Deployment	College Event Website on GitHub Pages	HTML, CSS, folder structure, Git commit, GitHub Pages
 
-## Run locally
+Practical details
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/YOUR-USERNAME/techfest.git
-   ```
-2. Open `index.html` in any web browser.
+Practical 1: Travel Information Webpage
 
-## Deploy with GitHub Pages
+A complete HTML5 page about a tourist place (Chitrakote Falls) with a title, main heading, two paragraphs, an unordered list of three places to visit, heading levels, line breaks, a horizontal rule, text formatting tags and an HTML comment.
 
-1. Create a new public repository named `techfest`.
-2. Upload `index.html`, `README.md`, the `css` folder and the `images` folder.
-3. Save the changes with a commit.
-4. Go to **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and the `/ (root)` folder, then click **Save**.
-6. Wait a few minutes, then open the published URL.
+Practical 2: Event Registration Page
 
-## Testing checklist
+A registration form with fields for name, email, phone number and date of birth, an event-category dropdown, a terms checkbox, and Submit and Reset buttons. Validation uses suitable input types, labels, required, and a pattern for the phone number.
 
-- [ ] Banner image loads
-- [ ] Navigation links scroll to the correct sections
-- [ ] Schedule table displays correctly
-- [ ] Email and phone links work
-- [ ] Layout looks right on a mobile screen
+Practical 3: Responsive Course Page
 
-## Author
+Three course sections styled with an external stylesheet (colours, fonts, background, borders, margins, padding and widths). The sections are arranged with CSS Grid, change appearance on hover, and stack into one column on mobile screens using a media query.
 
-- Name: YOUR NAME
-- Roll number: YOUR ROLL NUMBER
-- Course: Web Development Laboratory, School of Computer Science and Engineering
+Practical 4: Simple Calculator
+
+Two number inputs and four buttons (add, subtract, multiply, divide). Each operation has its own function. Division by zero is blocked with a conditional statement. Clicks are handled with addEventListener() and the result is shown with DOM methods.
+
+Practical 5: Event Website with GitHub Pages
+
+A small event website with event name, date, venue, schedule and contact details, in an organised css/ and images/ folder structure. It is hosted in a separate repository named techfest and published with GitHub Pages.
