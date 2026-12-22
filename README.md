@@ -1,19 +1,21 @@
 # RU-26-00319_1C_Sonal-Yadav
-Web Development Laboratory: Set B
+# RU-26-00319_1C_Sonal-Yadav
 
-University: Rungta International Skills University, Bhilai
-School: School of Computer Science and Engineering
-Course: Web Development: HTML, CSS, and JavaScript
-Course Code: RU-100-01-00002-V2
+## Web Development Laboratory: Set B
 
-Name: YOUR NAME
-Roll Number: YOUR ROLL NUMBER
+- **University:** Rungta International Skills University, Bhilai
+- **School:** School of Computer Science and Engineering
+- **Course:** Web Development: HTML, CSS, and JavaScript
+- **Course Code:** RU-100-01-00002-V2
+- **Name:** Sonal Yadav
+- **Roll Number:** RU-26-00319
 
 This repository contains five practicals, one from each unit of the course.
 
-Repository structure
+## Repository structure
 
-web-lab/
+```
+RU-26-00319_1C_Sonal-Yadav/
 ├── README.md
 ├── practical1/
 │   └── index.html
@@ -31,34 +33,42 @@ web-lab/
     │   └── style.css
     └── images/
         └── banner.svg
+```
 
-Practicals
+## Practicals
 
-No.	Unit	Title	Topics used
-1	HTML Fundamentals	Travel Information Webpage	HTML5 structure, headings, paragraphs, <br>, <hr>, text formatting, unordered list, comment
-2	HTML5 Web Page Development	Online Event Registration Page	Form, input types, labels, dropdown, checkbox, required validation, Submit and Reset
-3	CSS	Responsive College Course Page	External CSS, Grid, box model, :hover, media query
-4	JavaScript Fundamentals	Interactive Simple Calculator	Functions, conditionals, addEventListener(), DOM methods
-5	Web Hosting and Deployment	College Event Website on GitHub Pages	HTML, CSS, folder structure, Git commit, GitHub Pages
+| No. | Unit | Title | Topics used |
+|-----|------|-------|-------------|
+| 1 | HTML Fundamentals | Travel Information Webpage | HTML5 structure, headings, paragraphs, line breaks, horizontal rule, text formatting, unordered list, comment |
+| 2 | HTML5 Web Page Development | Online Event Registration Page | Form, input types, labels, dropdown, checkbox, required validation, Submit and Reset |
+| 3 | CSS | Responsive College Course Page | External CSS, Grid, box model, hover, media query |
+| 4 | JavaScript Fundamentals | Interactive Simple Calculator | Functions, conditionals, addEventListener(), DOM methods |
+| 5 | Web Hosting and Deployment | College Event Website on GitHub Pages | HTML, CSS, folder structure, Git commit, GitHub Pages |
 
-Practical details
+## Practical details
 
-Practical 1: Travel Information Webpage
-
+### Practical 1: Travel Information Webpage
 A complete HTML5 page about a tourist place (Chitrakote Falls) with a title, main heading, two paragraphs, an unordered list of three places to visit, heading levels, line breaks, a horizontal rule, text formatting tags and an HTML comment.
 
-Practical 2: Event Registration Page
+### Practical 2: Event Registration Page
+A registration form with fields for name, email, phone number and date of birth, an event-category dropdown, a terms checkbox, and Submit and Reset buttons. Validation uses suitable input types, labels, `required`, and a pattern for the phone number.
 
-A registration form with fields for name, email, phone number and date of birth, an event-category dropdown, a terms checkbox, and Submit and Reset buttons. Validation uses suitable input types, labels, required, and a pattern for the phone number.
-
-Practical 3: Responsive Course Page
-
+### Practical 3: Responsive Course Page
 Three course sections styled with an external stylesheet (colours, fonts, background, borders, margins, padding and widths). The sections are arranged with CSS Grid, change appearance on hover, and stack into one column on mobile screens using a media query.
 
-Practical 4: Simple Calculator
+### Practical 4: Simple Calculator
+Two number inputs and four buttons (add, subtract, multiply, divide). Each operation has its own function. Division by zero is blocked with a conditional statement. Clicks are handled with `addEventListener()` and the result is shown with DOM methods.
 
-Two number inputs and four buttons (add, subtract, multiply, divide). Each operation has its own function. Division by zero is blocked with a conditional statement. Clicks are handled with addEventListener() and the result is shown with DOM methods.
+### Practical 5: Event Website with GitHub Pages
+A small event website with event name, date, venue, schedule and contact details, in an organised `css/` and `images/` folder structure, published with GitHub Pages.
 
-Practical 5: Event Website with GitHub Pages
+## How to run locally
 
-A small event website with event name, date, venue, schedule and contact details, in an organised css/ and images/ folder structure. It is hosted in a separate repository named techfest and published with GitHub Pages.
+Open the `index.html` file of any practical folder in a web browser. No installation or build step is needed.
+
+## Technologies used
+
+- HTML5
+- CSS3 (Grid, media queries)
+- JavaScript (ES6)
+- Git, GitHub and GitHub Pages
