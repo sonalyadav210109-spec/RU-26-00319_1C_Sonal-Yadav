@@ -1,5 +1,4 @@
 # RU-26-00319_1C_Sonal-Yadav
-# RU-26-00319_1C_Sonal-Yadav
 
 ## Web Development Laboratory: Set B
 
@@ -8,7 +7,7 @@
 - **Course:** Web Development: HTML, CSS, and JavaScript
 - **Course Code:** RU-100-01-00002-V2
 - **Name:** Sonal Yadav
-- **Roll Number:** RU-26-00319
+- **ERP:** RU-26-00319
 
 This repository contains five practicals, one from each unit of the course.
 
@@ -29,10 +28,8 @@ RU-26-00319_1C_Sonal-Yadav/
 │   └── script.js
 └── practical5/
     ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        └── banner.svg
+    ├── style.css
+   
 ```
 
 ## Practicals
