@@ -59,10 +59,6 @@ Two number inputs and four buttons (add, subtract, multiply, divide). Each opera
 ### Practical 5: Event Website with GitHub Pages
 A small event website with event name, date, venue, schedule and contact details, in an organised `css/` and `images/` folder structure, published with GitHub Pages.
 
-## How to run locally
-
-Open the `index.html` file of any practical folder in a web browser. No installation or build step is needed.
-
 ## Technologies used
 
 - HTML5
